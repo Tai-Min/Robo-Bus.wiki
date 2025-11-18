@@ -1,4 +1,5 @@
 
+This repo is for collaborators only for now. Outside PRs won't be accepted at this moment.
 # General rules
 * A branch name shall start with either prefix: <br/>
     * repo/ - Main change is repo's workflow related (actions, etc.)
@@ -11,9 +12,8 @@
 * Commits to master branch require signoff
 
 # Electronics workflow
-
 ## Creating a PR
-
+* If there are edited KiCad files, assign run_tests label for ERC, DRC and graphical output
 ## Creating a release candidate
 
 ## Testing release candidate
