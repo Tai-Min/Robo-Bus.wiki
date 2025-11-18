@@ -1,0 +1,15 @@
+# GitHub Actions 
+There are several actions running on this repo to provide a consistent development pipeline:
+* pr_rule_enforcer.yml - Check branch name and commit signoff ([Workflows](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#general-rules)). This check is required.
+* pr_labeler.yml - Label PRs and issues automatically.
+* pr_alerts.yml - Look for suspicious stuff, like changes to actions.
+* pr_commenter.yml - Post PR comments for outside PRs that don't have write access to the repo.
+* test_runner.yml - Performs any necessary testing. Fires after run_tests label was added. Requires manual approval for outside PRs.
+* label_remover.yml - Removes run_tests label after it was added.
+
+There are also some supplementary actions:
+* hardware_checks.yml - Part of test_runner.yml, runs KiCad specific tests.
+* hil_tests.yml - WIP, after hardware is manufactured, create hardware in the loop tests for it.
+* stale_branch_watcher.yml - Removes branches created by bots.
+* handle_skipped.yml - If specific test is skipped, this is used to set the correct state of this test for test_runner.yml.
+* committer_check/action.yml - Check whether PR creator has write access or not.
