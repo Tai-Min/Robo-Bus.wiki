@@ -13,7 +13,10 @@ This repo is for collaborators only for now. Outside PRs won't be accepted at th
 
 # Electronics workflow
 ## Creating a PR
-* If there are any changed KiCad files, assign run_tests label for ERC, DRC and graphical output
+* If there are any changed KiCad files, assign run_tests label for ERC, DRC and graphical output.
+
 ## Creating a release candidate
+* WIP, add action to prepare release files such as gerber files
 
 ## Testing release candidate
+* WIP, add manual scripts for testing electronics 
