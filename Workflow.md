@@ -19,7 +19,7 @@ This repo is for collaborators only for now. Outside PRs won't be accepted at th
 Versioning uses major.minor.patch(d/rc) format, where:
 * major - Major changes within schematics, like new MCU, new functionality, modified functionality that breaks compatibility with previous releases
 * minor - Minor changes that do not break compatibility with previous releases, such as different USB Hub IC, added some status LEDs, etc.
-* patch - Bug fixes within the circuit, trace rerouting test points / jumpers removal
+* patch - Bug fixes within the circuit, trace rerouting, test points / jumpers removal
 * d - Development board with test points / jumpers
 * rc - Release candidate, successor of the "d" board with testing stuff removed
 
