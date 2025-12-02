@@ -11,12 +11,21 @@ This repo is for collaborators only for now. Outside PRs won't be accepted at th
 * Linear history is required within the repo
 * Commits to master branch require signoff
 
-# Electronics workflow
+# Hardware workflow
 ## Creating a PR
 * If there are any changed KiCad files, assign run_tests label for ERC, DRC and graphical output.
 
 ## Creating a release candidate
-* WIP, add action to prepare release files such as gerber files
+TODO: rewrite this
+1. Create schematics + PCB with test points / test jumpers, marked as revision n.0 (i.e 0.0) where n is an increment of 1 of a previous release
+2. Create a pre release with production files and docs (schematics, pcb) in pdf format
+3. Assembly
+4. Create or run existing associated tests
+5. If not passed go back to start and increase revision's suffix by 1
+6. Remove test points / test jumpers
+7. Create a pre release candidate with production files and docs marked as revision (n+1).0
+8. Rerun tests if possible
+9. If not passed (somehow) go back to start and increase revision's suffix by 1
 
 ## Testing release candidate
 * WIP, add manual scripts for testing electronics 
