@@ -13,3 +13,4 @@ There are also some supplementary actions:
 * stale_branch_watcher.yml - Removes branches created by bots.
 * handle_skipped.yml - If specific test is skipped, this is used to set the correct state of this test for test_runner.yml.
 * committer_check/action.yml - Check whether PR creator has write access or not.
+* comment_remover/action.yml - Remove old comments on a PR posted after rest_runner.yml
