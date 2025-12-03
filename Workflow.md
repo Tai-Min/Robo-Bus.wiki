@@ -29,6 +29,7 @@ Manually triger an [Create hardware release](https://github.com/Tai-Min/Robo-Bus
 * Name: Name of the release, such as bus_connector_1.0.0d
 * SHA: Commit id on which the release is based on
 * Project names: Comma separated folder names in hw/ folder
+When the action finishes, it will open an issue with its results and a link to a zip with generated artifacts.
 
 ## Full hardware release workflow
 ### Development workflow:
