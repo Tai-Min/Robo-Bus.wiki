@@ -31,6 +31,15 @@ Manually triger an [Create hardware release](https://github.com/Tai-Min/Robo-Bus
 * Project names: Comma separated folder names in hw/ folder
 When the action finishes, it will open an issue with its results and a link to a zip with generated artifacts.
 
+## Publishing pre release
+Under issue created by [Creating release files](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#creating-release-files) post a comment:
+```
+/release
+
+<some release description>
+```
+This will create a pre release draft.
+
 ## Full hardware release workflow
 ### Development workflow:
 0. New board starts with version 1.0.0d
@@ -43,7 +52,7 @@ When the action finishes, it will open an issue with its results and a link to a
 6. If passed then switch to release candidate workflow
 ### Release candidate workflow
 1. Remove test points / test jumpers and edit versioning from <CURRENT_VERSION>d to <CURRENT_VERSION>rc
-7. Create a pre release candidate with production files and docs (see [Creating release files](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#creating-release-files))
+7. Create a [pre release candidate](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#publishing-pre-release) with production files and docs (see [Creating release files](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#creating-release-files))
 8. Rerun tests if possible
 9. If not passed, depending the severity of problems, switch back to development workflow or keep the release candidate workflow for minor fixes
 10. If passed, create release candidate with the same commit id as the working pre release board
