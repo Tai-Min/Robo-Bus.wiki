@@ -15,25 +15,34 @@ This repo is for collaborators only for now. Outside PRs won't be accepted at th
 ## Creating a PR
 * If there are any changed KiCad files, assign run_tests label for ERC, DRC and graphical output.
 
-## Creating a release candidate
+## Versioning a release candidate
 Versioning uses major.minor.patch(d/rc) format, where:
 * major - Major changes within schematics, like new MCU, new functionality, modified functionality that breaks compatibility with previous releases
 * minor - Minor changes that do not break compatibility with previous releases, such as different USB Hub IC, added some status LEDs, etc.
 * patch - Bug fixes within the circuit, trace rerouting, test points / jumpers removal
 * d - Development board with test points / jumpers
 * rc - Release candidate, successor of the "d" board with testing stuff removed
+When versioning a new release make sure to change ${REVISION} variable in KiCad project too.
 
+## Creating release files
+Manually triger an [Create hardware release](https://github.com/Tai-Min/Robo-Bus/actions/workflows/create_hw_release.yml) action with:
+* Name: Name of the release, such as bus_connector_1.0.0d
+* SHA: Commit id on which the release is based on
+* Project names: Comma separated folder names in hw/ folder
+
+## Full hardware release workflow
 ### Development workflow:
 0. New board starts with version 1.0.0d
 1. Create / edit schematics + PCB with test points / test jumpers
-2. Create a pre release with production files and docs (schematics, pcb) in pdf format
+2. Create a pre release with production files and docs (schematics, pcb) in pdf format (see [Creating release files](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#creating-release-files))
+
 3. Assembly
 4. Create or run existing associated tests
 5. If not passed go back to start and edit versioning accordingly to new edits
 6. If passed then switch to release candidate workflow
 ### Release candidate workflow
 1. Remove test points / test jumpers and edit versioning from <CURRENT_VERSION>d to <CURRENT_VERSION>rc
-7. Create a pre release candidate with production files and docs
+7. Create a pre release candidate with production files and docs (see [Creating release files](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#creating-release-files))
 8. Rerun tests if possible
 9. If not passed, depending the severity of problems, switch back to development workflow or keep the release candidate workflow for minor fixes
 10. If passed, create release candidate with the same commit id as the working pre release board
