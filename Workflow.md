@@ -44,7 +44,7 @@ This will create a pre release draft.
 ### Development workflow:
 0. New board starts with version 1.0.0d
 1. Create / edit schematics + PCB with test points / test jumpers
-2. Create a pre release with production files and docs (schematics, pcb) in pdf format (see [Creating release files](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#creating-release-files))
+2. Create a [pre release](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#publishing-pre-release) with [production files and docs (schematics, pcb) in pdf format](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#creating-release-files)
 
 3. Assembly
 4. Create or run existing associated tests
@@ -52,7 +52,7 @@ This will create a pre release draft.
 6. If passed then switch to release candidate workflow
 ### Release candidate workflow
 1. Remove test points / test jumpers and edit versioning from <CURRENT_VERSION>d to <CURRENT_VERSION>rc
-7. Create a [pre release candidate](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#publishing-pre-release) with production files and docs (see [Creating release files](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#creating-release-files))
+7. Create a [pre release candidate](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#publishing-pre-release) with [production files and docs (schematics, pcb) in pdf format](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#creating-release-files)
 8. Rerun tests if possible
 9. If not passed, depending the severity of problems, switch back to development workflow or keep the release candidate workflow for minor fixes
 10. If passed, create release candidate with the same commit id as the working pre release board
