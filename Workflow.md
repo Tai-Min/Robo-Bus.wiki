@@ -26,7 +26,7 @@ When versioning a new release make sure to change ${REVISION} variable in KiCad 
 
 ## Creating release files
 Manually triger an [Create hardware release](https://github.com/Tai-Min/Robo-Bus/actions/workflows/create_hw_release.yml) action with:
-* Name: Name of the release, such as bus_connector_1.0.0d. If the workflow is triggered outside of a release, please use different naming scheme, i.e starting with "private_".
+* Name: Name of the release, such as bus_connector_rev1.0.0d. If the workflow is triggered outside of a release, please use different naming scheme, i.e starting with "private_".
 * SHA: Commit id on which the release is based on
 * Project names: Comma separated folder names in hw/ folder
 When the action finishes, it will open an issue with its results and a link to a zip with generated artifacts.
