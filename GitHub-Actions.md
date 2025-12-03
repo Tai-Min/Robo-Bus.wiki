@@ -6,7 +6,8 @@ There are several actions running on this repo to provide a consistent developme
 * pr_commenter.yml - Post PR comments for outside PRs that don't have write access to the repo.
 * test_runner.yml - Performs any necessary testing. Fires after run_tests label was added. Requires manual approval for outside PRs.
 * label_remover.yml - Removes run_tests label after it was added.
-* create_hw_release.yml - Create zip file containing design / production / docs for a given hw/ project at given commit ID, when finished, an issue is created with the result.
+* create_hw_release.yml - Create zip file containing design / production / docs for a given hw/ project at given commit ID, when finished, an issue is created with the result. This shall be run manually. See [Creating release files](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#creating-release-files)
+* release_publisher.yml - Create pre release draft from an issue comment. This shall be run by commenting /release under an issue created by create_hw_release.yml. See [Publishing pre release](https://github.com/Tai-Min/Robo-Bus/wiki/Workflow#publishing-pre-release)
 
 There are also some supplementary actions:
 * hardware_checks.yml - Part of test_runner.yml, runs KiCad specific tests.
